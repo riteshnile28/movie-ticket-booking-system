@@ -171,7 +171,7 @@ Contributions, issues, and feature requests are welcome!
 
 - GitHub: [@riteshnile28](https://github.com/riteshnile28)
 - Email: [riteshnile28@gmail.com](mailto:riteshnile28@gmail.com)
-
+- Linkedin: https://www.linkedin.com/in/ritesh-nile28/
 ---
 
 ## 📄 License
